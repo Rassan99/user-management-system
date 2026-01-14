@@ -1,0 +1,158 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #222;
+  color: #fff;
+}
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px 0;
+  box-sizing: border-box;
+}
+button {
+  padding: 8px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+th,
+td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+.message {
+  margin-top: 10px;
+}
+.controls {
+  margin-bottom: 10px;
+}
+
+.modal {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+.modal-content {
+  background: #fff;
+  padding: 16px;
+  width: 320px;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  max-height: 90vh;
+  overflow: auto;
+  margin: auto;
+  max-width: 420px;
+  width: 90%;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+.modal[aria-hidden="false"] .modal-content {
+  transform: translateY(0);
+  opacity: 1;
+}
+.modal[aria-hidden="true"] .modal-content {
+  transform: translateY(-8px);
+  opacity: 0;
+}
+.modal h3 {
+  margin-top: 0;
+}
+.modal .modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.modal-content input[type="text"],
+.modal-content input[type="number"],
+.modal-content input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 8px 0;
+  box-sizing: border-box;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+}
+.btn-secondary {
+  background: #6c757d;
+  color: #fff;
+}
+.btn-danger {
+  background: #dc3545;
+  color: #fff;
+}
+
+button:focus {
+  outline: 3px solid rgba(0, 123, 255, 0.25);
+}
+
+button.btn::before {
+  display: inline-block;
+  width: 18px;
+  text-align: center;
+  line-height: 1;
+}
+button.edit.btn::before {
+  content: "✎";
+}
+button.delete.btn::before {
+  content: "🗑";
+}
+
+button.edit.btn {
+  background: #17a2b8;
+  color: #fff;
+}
+button.delete.btn {
+  background: #dc3545;
+  color: #fff;
+}
+
+#usersTable button.btn {
+  padding: 6px 8px;
+  font-size: 14px;
+}
